@@ -18,7 +18,7 @@ const LANGS = [
   { id: 'bn', script: 'bengali', segs: ['হ্যালো, আমি', 'তৌসিফ', 'মুশতাক'] },
   { id: 'es', script: 'latin', segs: ['Hola, soy', 'Tausif', 'Mushtaque'] },
   { id: 'fr', script: 'latin', segs: ['Bonjour, je suis', 'Tausif', 'Mushtaque'] },
-  { id: 'ja', script: 'japanese', segs: ['はじめまして、', 'タウシフ', 'ムシュタク'] },
+  { id: 'ja', script: 'japanese', segs: ['はじめまして、', 'トシフ', 'ムシュタク'] },
 ];
 
 const SPACE = 300; // advance of a space, in 1/1000 em

@@ -148,9 +148,23 @@ section {
   border-radius: 4px;
 }
 
+.skill-group {
+  display: table;
+  margin: 2.5rem 0 0;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.95rem;
+  color: var(--comment);
+  background: var(--dark-bg);
+  border-radius: 4px;
+}
+
+.skill-group::before {
+  content: '// ';
+}
+
 .skill-grid {
   list-style: none;
-  margin: 2rem 0 0;
+  margin: 1.25rem 0 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
@@ -257,11 +271,78 @@ button:hover {
   50% { opacity: 0; }
 }
 
+/* Projects: plain readable cards */
+.projects {
+  grid-column: 2 / 12;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
 .project {
-  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
   background: rgba(30, 30, 40, 0.5);
-  padding: 1rem;
+  padding: 1.25rem;
   border-radius: 4px;
+  border-top: 2px solid var(--highlight);
+}
+
+.project h3 {
+  margin: 0;
+  color: #fff;
+}
+
+.project p {
+  margin: 0.5rem 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  line-height: 1.55;
+}
+
+.project .project-kind {
+  margin-top: 0.25rem;
+  color: var(--comment);
+  font-family: inherit;
+  font-size: 0.85rem;
+}
+
+.tags {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tags li {
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  color: var(--property);
+  border: 1px solid rgba(156, 220, 254, 0.35);
+  border-radius: 999px;
+}
+
+.project-links {
+  margin-top: auto !important;
+  padding-top: 0.75rem;
+  display: flex;
+  gap: 1.25rem;
+}
+
+.project-links a,
+.more a {
+  color: var(--highlight);
+  font-family: 'Source Code Pro', monospace;
+  text-decoration: none;
+}
+
+.project-links a:hover,
+.more a:hover {
+  text-decoration: underline;
 }
 
 .code-list {
