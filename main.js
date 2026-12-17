@@ -4,6 +4,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader';
 import { createOverlay } from './overlay';
 import { createLetters } from './letters';
 import { createSkills } from './skills';
+import { createLogo3D } from './logo3d';
 
 // Scene setup
 const scene = new THREE.Scene();
@@ -142,6 +143,9 @@ const overlay = createOverlay();
 const letters = createLetters(overlay);
 const skills = createSkills(overlay);
 const clock = new THREE.Clock();
+
+// NSU logo as a small 3D medallion in the About section
+createLogo3D(document.querySelector('.uni-logo'), '/nsu-logo.svg');
 
 let floatAngle = 0;
 // Animation loop
